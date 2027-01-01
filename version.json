@@ -1,10 +1,10 @@
 {
-  "version": "4.2.0",
-  "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.0/autokey.exe",
+  "version": "4.2.1",
+  "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.1/autokey.exe",
   "urls": [
-    "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.0/autokey.exe"
+    "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.1/autokey.exe"
   ],
-  "sha256": "1080f01d05861e31b79cfc439ef7f1ef510c0337d00031be40fc211acfb988a6",
-  "notes": "第一个支持在线自动更新的版本",
-  "size": 44845261
+  "sha256": "1e06ec4944775f866fc170cde7ddc088c16cfbe5f14c7d4412f69017bd5c47d2",
+  "notes": "收款码放大并可点开大图，扫码更稳",
+  "size": 45028106
 }
