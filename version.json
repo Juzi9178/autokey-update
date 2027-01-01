@@ -1,10 +1,10 @@
 {
-  "version": "4.3.1",
+  "version": "4.3.2",
   "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe",
   "urls": [
     "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe"
   ],
-  "sha256": "cf6e75f9726a2bc4eb2e1b8256c8a3efd3e2ff85fca84cdd031edb78a61e1e28",
-  "notes": "4.3.1：修好更新后首次启动偶尔报 Python DLL 错误的问题；自动聆听、自动写入、更新保留设置和已测歌曲调性都在",
-  "size": 45050530
+  "sha256": "c0c35522172738118e67c645fe9fba4409e8939e834c26fe70aaa20d24d76fd5",
+  "notes": "4.3.2：更新后自动重启不再报 Python DLL 错误；打开就能看到更新提示；自动聆听/自动写入/记住你的设置与已测调性",
+  "size": 45051731
 }
