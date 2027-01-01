@@ -1,10 +1,10 @@
 {
-  "version": "4.3.0",
+  "version": "4.3.1",
   "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe",
   "urls": [
     "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe"
   ],
-  "sha256": "d9e3868c82cd6d63acdf3ca6523bfbb1d962603be1d12b3f9fc0fc61a74728c6",
-  "notes": "4.3.0：打开就自动聆听，不用再点开始听；自动写入 Auto-Tune 常开（取消勾选项）；更新后自动保留你的设置和已测歌曲调性",
-  "size": 45048447
+  "sha256": "cf6e75f9726a2bc4eb2e1b8256c8a3efd3e2ff85fca84cdd031edb78a61e1e28",
+  "notes": "4.3.1：修好更新后首次启动偶尔报 Python DLL 错误的问题；自动聆听、自动写入、更新保留设置和已测歌曲调性都在",
+  "size": 45050530
 }
