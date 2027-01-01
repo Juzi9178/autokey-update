@@ -1,10 +1,10 @@
 {
-  "version": "4.3.2",
+  "version": "4.3.3",
   "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe",
   "urls": [
     "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe"
   ],
-  "sha256": "c0c35522172738118e67c645fe9fba4409e8939e834c26fe70aaa20d24d76fd5",
-  "notes": "4.3.2：更新后自动重启不再报 Python DLL 错误；打开就能看到更新提示；自动聆听/自动写入/记住你的设置与已测调性",
-  "size": 45051731
+  "sha256": "e2f84fae0623ec71cbb749758c9268b35cf8704d1019d1ea6bac5515bcfff548",
+  "notes": "4.3.3：更新后自动重启换成更稳的启动方式，以后不会再弹 Python 错误框；自动聆听、自动写入、记住设置与已测调性",
+  "size": 45052218
 }
