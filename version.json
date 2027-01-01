@@ -1,10 +1,10 @@
 {
-  "version": "4.2.2",
+  "version": "4.2.3",
   "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.2/autokey.exe",
   "urls": [
     "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.2/autokey.exe"
   ],
   "sha256": "90bd165f0ee6e86b1176a4375d1a029d12bfaa13c38e6d0e7338a17ae040b105",
-  "notes": "更新源加国内镜像，GitHub 抽风也能查到新版",
+  "notes": "（测试用）验证自动更新链路",
   "size": 45030985
 }
