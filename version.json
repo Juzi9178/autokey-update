@@ -1,10 +1,10 @@
 {
-  "version": "4.2.4",
+  "version": "4.3.0",
   "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe",
   "urls": [
     "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.4/autokey.exe"
   ],
-  "sha256": "6cb65bc8d176c7c373741b56bb59d93a37f216297669b241618af764ebdfa39f",
-  "notes": "下载走国内 npm 镜像，43MB 约 3 秒；慢网不再超时；显示下载速度与剩余时间",
-  "size": 45045968
+  "sha256": "d9e3868c82cd6d63acdf3ca6523bfbb1d962603be1d12b3f9fc0fc61a74728c6",
+  "notes": "4.3.0：打开就自动聆听，不用再点开始听；自动写入 Auto-Tune 常开（取消勾选项）；更新后自动保留你的设置和已测歌曲调性",
+  "size": 45048447
 }
