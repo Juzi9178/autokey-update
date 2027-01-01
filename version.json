@@ -1,11 +1,10 @@
 {
   "version": "4.2.3",
-  "url": "https://ghproxy.net/https://github.com/Juzi9178/autokey-update/releases/download/v4.2.2/autokey.exe",
+  "url": "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.3/autokey.exe",
   "urls": [
-    "https://ghproxy.net/https://github.com/Juzi9178/autokey-update/releases/download/v4.2.2/autokey.exe",
-    "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.2/autokey.exe"
+    "https://github.com/Juzi9178/autokey-update/releases/download/v4.2.3/autokey.exe"
   ],
-  "sha256": "90bd165f0ee6e86b1176a4375d1a029d12bfaa13c38e6d0e7338a17ae040b105",
-  "notes": "测试用：验证下载与自动替换",
-  "size": 45030985
+  "sha256": "6faf2dd26cb7beacd05ec7b539eab66f105d902cffd7b43233208d39bf711cb8",
+  "notes": "修复自动更新：多源并行下载、替换重启稳定",
+  "size": 45046411
 }
